@@ -1,0 +1,9 @@
+# Generated Flutter platform folders: leave them out of GitHub's language
+# statistics so the repository shows the app's own language (Dart).
+**/android/** linguist-vendored
+**/ios/** linguist-vendored
+**/linux/** linguist-vendored
+**/macos/** linguist-vendored
+**/windows/** linguist-vendored
+**/web/** linguist-vendored
+arabic_digit_recognizer/** linguist-vendored
