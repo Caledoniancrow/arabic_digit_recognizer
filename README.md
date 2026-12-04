@@ -42,6 +42,10 @@ The model does well on clean benchmark images, but a phone photo of handwriting 
 3. **The model.** A multilayer perceptron (two hidden layers of 128 and 64 units) trained on the 70,000-image AHDD dataset. The course allowed an MLP, SVM or logistic regression, but not CNNs. Dropout (0.2) and data augmentation (rotation ±15°, zoom 10%, shifts 10%) together raised test accuracy from 98.20% to 98.54% and cut test loss by 48.5%.
 4. **On the phone.** The Keras model is converted to TensorFlow Lite (429 KB) and runs offline on 4 CPU threads. Each digit gets a box colored by the model's confidence: green at 85% or more, orange from 60% to 84%, red below 60%.
 
+## Report
+
+[Project report (PDF, 18 pages)](docs/report.pdf): the course report from May 2026, with the training curves, confusion matrices and per-digit accuracy. It describes the app as it was then; the preprocessing has changed since, and this README describes the current code.
+
 ## Code
 
 - `lib/classifier.dart`: finding the digits (OpenCV) and running the model
